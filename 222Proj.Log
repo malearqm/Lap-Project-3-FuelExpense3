@@ -1,0 +1,12 @@
+
+Mileage Calculations
+Type of Car        | Start Miles | End Miles | Distance | Gallons | Price  | Cost    | Miles/Gal | Gal/Mile
+-----------------------------------------------------------------------------------------------------------
+09 Toyota Prius    | 10000       | 10440     | 440      | 10.0    | 2.99   | 29.90   | 44.0      | 0.0227  
+08 Honda CRV       | 50013       | 50460     | 447      | 14.8    | 3.01   | 44.55   | 30.2      | 0.0331  
+05 Ford Focus      | 2007        | 2250      | 243      | 12.2    | 2.98   | 36.36   | 19.9      | 0.0502  
+02 Toyota Tacoma   | 98234       | 98589     | 355      | 17.5    | 3.09   | 54.07   | 20.3      | 0.0493  
+
+Cars with MPG > 25.0:
+09 Toyota Prius
+08 Honda CRV
